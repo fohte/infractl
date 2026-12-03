@@ -34,9 +34,11 @@ Use a bullet list (`-`). One bullet per point; use nested bullets for supporting
 
 <details>
 <summary>Design decisions</summary>
+
 <!--
 Group by decision axis. Use one H4 per axis, even if there is only one axis. Each axis has a table with the chosen design and the rejected alternatives. Both Pros and Cons are required for every row. If you cannot fill them in, the decision is too shallow — think again before writing. Delete this entire subsection only for trivial PRs where no alternative was considered (e.g., typo fixes).
 -->
+
 #### <Decision axis>
 
 | Decision | Design | Pros | Cons |
@@ -45,6 +47,7 @@ Group by decision axis. Use one H4 per axis, even if there is only one axis. Eac
 | Rejected |        |      |      |
 
 </details>
+
 ### Breaking changes
 
 <!--
