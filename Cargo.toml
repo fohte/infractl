@@ -23,7 +23,7 @@ tokio-postgres = "=0.7.18"
 
 [dev-dependencies]
 indoc = "=2.0.7"
-rstest = "=0.28.0"
+rstest = "=0.29.1"
 temp-env = "=0.3.6"
 tempfile = "=3.27.0"
 
