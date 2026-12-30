@@ -36,7 +36,7 @@ jobs:
           identity: ${{ github.event.repository.name }}-release-please
           domain: octo-sts.fohte.net
 
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         id: release
         with:
           token: ${{ steps.octo-sts.outputs.token }}
@@ -57,7 +57,7 @@ jobs:
           if OUTPUT=$(gh pr merge "$PR_NUMBER" --squash --auto -R "${{ github.repository }}" 2>&1); then
             echo "$OUTPUT"
             echo "Auto-merge enabled successfully"
-          elif echo "$OUTPUT" | grep -q "clean status"; then
+          elif grep -q "clean status" <<<"$OUTPUT"; then
             echo "$OUTPUT"
             echo "PR is in clean status, merging directly"
             gh pr merge "$PR_NUMBER" --squash -R "${{ github.repository }}"
