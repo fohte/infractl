@@ -19,7 +19,7 @@ serde_json = "=1.0.151"
 serde_yaml = "=0.9.34"
 thiserror = "=2.0.24"
 tokio = { version = "=1.53.1", features = ["macros", "rt", "time"] }
-tokio-postgres = "=0.7.18"
+tokio-postgres = "=0.7.19"
 
 [dev-dependencies]
 indoc = "=2.0.9"
