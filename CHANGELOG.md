@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.12](https://github.com/fohte/infractl/compare/v0.1.11...v0.1.12) (2026-12-30)
+
+
+### Dependencies
+
+* update rust crate anyhow to v1.0.105 ([#121](https://github.com/fohte/infractl/issues/121)) ([2ed22f7](https://github.com/fohte/infractl/commit/2ed22f757f73f1cb66b28ad3c69fd3da46f1fb37))
+* update rust crate serde_json to v1.0.157 ([#129](https://github.com/fohte/infractl/issues/129)) ([77c3d94](https://github.com/fohte/infractl/commit/77c3d94ba37b195f77b1d6a9570e36e9f1eea0ac))
+* update rust crate tokio-postgres to v0.7.19 ([#130](https://github.com/fohte/infractl/issues/130)) ([5a174d9](https://github.com/fohte/infractl/commit/5a174d94d2b90e8489a7db010709ba38c3dcfee4))
+
 ## [0.1.11](https://github.com/fohte/infractl/compare/v0.1.10...v0.1.11) (2026-12-30)
 
 
