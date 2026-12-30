@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.11](https://github.com/fohte/infractl/compare/v0.1.10...v0.1.11) (2026-12-30)
+
+
+### Dependencies
+
+* update rust crate clap to v4.6.10 ([#122](https://github.com/fohte/infractl/issues/122)) ([09d0043](https://github.com/fohte/infractl/commit/09d00430a0f324ba4ed11d9bc1aa4ca6ce98069d))
+* update rust crate indoc to v2.0.9 ([#124](https://github.com/fohte/infractl/issues/124)) ([6672cb9](https://github.com/fohte/infractl/commit/6672cb9ab4485b5392f19cadfe1914e75f1736a8))
+
 ## [0.1.10](https://github.com/fohte/infractl/compare/v0.1.9...v0.1.10) (2026-09-22)
 
 
