@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.14](https://github.com/fohte/infractl/compare/v0.1.13...v0.1.14) (2026-12-31)
+
+
+### Dependencies
+
+* update rust to v1.101.0 ([#134](https://github.com/fohte/infractl/issues/134)) ([931a6ba](https://github.com/fohte/infractl/commit/931a6ba59f8644cb127c3b403cb2e5e399ea5385))
+
 ## [0.1.13](https://github.com/fohte/infractl/compare/v0.1.12...v0.1.13) (2026-12-30)
 
 
